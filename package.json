@@ -1,0 +1,12 @@
+{
+  "name": "ai-todo-agent",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter todo-mcp-server dev\" \"pnpm --filter todo-backend dev\" \"pnpm --filter todo-frontend dev\"",
+    "dev:frontend": "pnpm --filter todo-frontend dev",
+    "install:all": "pnpm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
