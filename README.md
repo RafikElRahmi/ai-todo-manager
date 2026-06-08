@@ -1,6 +1,6 @@
 # AI Todo Manager
 
-[![CI](https://github.com/YOUR_USERNAME/ai-todo-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/ai-todo-manager/actions/workflows/ci.yml)
+[![CI](https://github.com/RafikElRahmi/ai-todo-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/RafikElRahmi/ai-todo-manager/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue?logo=typescript)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://react.dev/)
 [![MCP](https://img.shields.io/badge/MCP-Protocol-green)](https://modelcontextprotocol.io/)
